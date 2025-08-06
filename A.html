@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Document</title>
+</head>
+<body>
+    <p>Ello lets do math</p>
+    <p id="demo"></p>
+    <script>
+        function sumres(){
+        var i;
+        var sum=0;
+          
+        for(i=0; i < arguments.length; i++){
+            sum = sum + arguments[i]
+
+        }
+        return sum
+        }
+        document.getElementById("demo").innerHTML = "The sum of 22+324+2 is = " + sumres(22,324,2)
+    </script>
+</body>
+</html>
